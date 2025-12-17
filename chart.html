@@ -1,0 +1,147 @@
+<script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+
+<div id="chart"></div>
+<script>
+google.charts.load('current', {packages: ['corechart', 'bar']});
+google.charts.setOnLoadCallback(drawChart);
+function drawChart() {
+var data = new google.visualization.arrayToDataTable([
+['Week', 'Work', 'Class', 'Other'],
+['Mon', 13, 0, 11], ['Tue', 7, 5, 12], ['Wed', 5, 8, 11], ['Thu', 10, 3, 11], ['Fri', 15, 0, 9],['Sat', 14, 0, 10], ['Sun', 12, 0, 12]
+]);
+var options = {
+title: 'Weekly time distribution',
+hAxis: { title: 'week'},
+vAxis: {title: 'hours'}
+};
+var chart = new google.visualization.ColumnChart(document.getElementById('chart'));
+chart.draw(data, options);
+}
+</script>
+
+
+
+
+
+
+<script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+
+
+<div id="piechart1" style="width: 900px; height: 500px;"></div>
+<script>
+google.charts.load('current', {'packages':['corechart']});
+google.charts.setOnLoadCallback(drawChart);
+function drawChart(){
+var data = google.visualization.arrayToDataTable([
+['Task', 'Hours'],
+['Work', 13], ['Class', 0], ['Other', 11]
+]);
+var options = {
+title: 'Monday',
+};
+var chart = new google.visualization.PieChart(document.getElementById('piechart1'));
+chart.draw(data, options);
+}
+</script>
+
+<div id="piechart2" style="width: 900px; height: 500px;"></div>
+<script>
+google.charts.load('current', {'packages':['corechart']});
+google.charts.setOnLoadCallback(drawChart);
+function drawChart(){
+var data = google.visualization.arrayToDataTable([
+['Task', 'Hours'],
+['Work', 7], ['Class', 5], ['Other', 12]
+]);
+var options = {
+title: 'Tuesday',
+};
+var chart = new google.visualization.PieChart(document.getElementById('piechart2'));
+chart.draw(data, options);
+}
+</script>
+
+<div id="piechart3" style="width: 900px; height: 500px;"></div>
+<script>
+google.charts.load('current', {'packages':['corechart']});
+google.charts.setOnLoadCallback(drawChart);
+function drawChart(){
+var data = google.visualization.arrayToDataTable([
+['Task', 'Hours'],
+['Work', 5], ['Class', 8], ['Other', 11]
+]);
+var options = {
+title: 'WednesTday',
+};
+var chart = new google.visualization.PieChart(document.getElementById('piechart3'));
+chart.draw(data, options);
+}
+</script>
+
+<div id="piechart4" style="width: 900px; height: 500px;"></div>
+<script>
+google.charts.load('current', {'packages':['corechart']});
+google.charts.setOnLoadCallback(drawChart);
+function drawChart(){
+var data = google.visualization.arrayToDataTable([
+['Task', 'Hours'],
+['Work', 10], ['Class', 3], ['Other', 11]
+]);
+var options = {
+title: 'Thursday',
+};
+var chart = new google.visualization.PieChart(document.getElementById('piechart4'));
+chart.draw(data, options);
+}
+</script>
+
+<div id="piechart5" style="width: 900px; height: 500px;"></div>
+<script>
+google.charts.load('current', {'packages':['corechart']});
+google.charts.setOnLoadCallback(drawChart);
+function drawChart(){
+var data = google.visualization.arrayToDataTable([
+['Task', 'Hours'],
+['Work', 15], ['Class', 0], ['Other', 9]
+]);
+var options = {
+title: 'Friday',
+};
+var chart = new google.visualization.PieChart(document.getElementById('piechart5'));
+chart.draw(data, options);
+}
+</script>
+
+<div id="piechart6" style="width: 900px; height: 500px;"></div>
+<script>
+google.charts.load('current', {'packages':['corechart']});
+google.charts.setOnLoadCallback(drawChart);
+function drawChart(){
+var data = google.visualization.arrayToDataTable([
+['Task', 'Hours'],
+['Work', 14], ['Class', 0], ['Other', 10]
+]);
+var options = {
+title: 'Saturday',
+};
+var chart = new google.visualization.PieChart(document.getElementById('piechart6'));
+chart.draw(data, options);
+}
+</script>
+
+<div id="piechart7" style="width: 900px; height: 500px;"></div>
+<script>
+google.charts.load('current', {'packages':['corechart']});
+google.charts.setOnLoadCallback(drawChart);
+function drawChart(){
+var data = google.visualization.arrayToDataTable([
+['Task', 'Hours'],
+['Work', 12], ['Class', 0], ['Other', 12]
+]);
+var options = {
+title: 'Sunday',
+};
+var chart = new google.visualization.PieChart(document.getElementById('piechart7'));
+chart.draw(data, options);
+}
+</script>
